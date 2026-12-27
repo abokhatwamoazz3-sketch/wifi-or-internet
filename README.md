@@ -17,6 +17,11 @@ Each answer comes with the numbers behind it (response time, download speed, fai
 
 ## Try it on your phone
 
+**Android, no computer needed:** open the [Preview build](../../releases/tag/preview) on your phone, download the `.apk` file and open it. Android asks you to allow installs from your browser or Files app the first time. The file is rebuilt by GitHub every time the code changes.
+
+**Android or iPhone, with a computer:**
+
+
 1. Install **Expo Go** from Google Play or the App Store.
 2. On a computer with [Node.js](https://nodejs.org) 22.18 or newer:
    ```bash
